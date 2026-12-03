@@ -1,7 +1,7 @@
 # My AI Portfolio
 
 **Name:** 
-**Course:** T.I.M.E. Generative AI Module
+**Course:** Generative AI Module
 **Batch / Year:** 
 
 ## About me
