@@ -1,1 +1,2 @@
-# my-ai-portfolio
+# Name : Mohammed Hassan
+# Department : ECE
